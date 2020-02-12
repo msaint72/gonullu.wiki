@@ -1,0 +1,4 @@
+Welcome to '''GONULLU ''' wiki!
+
+* [[projectSetup|Project setup]]
+* [[usefulLinks|Some useful links]]
